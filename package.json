@@ -1,0 +1,71 @@
+{
+  "name": "portfolio-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Open-source portfolio template. Edit one config file, pick a preset and a theme, deploy.",
+  "license": "MIT",
+  "packageManager": "pnpm@10.34.10",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "build:static": "STATIC_EXPORT=true next build && node scripts/fix-static-export.mjs",
+    "start": "next start",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "typecheck": "content-collections build && tsc --noEmit",
+    "check": "pnpm lint && pnpm typecheck && pnpm test && pnpm build",
+    "test": "tsx --test tests/*.test.tsx",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@content-collections/mdx": "^0.2.2",
+    "@radix-ui/react-slot": "^1.5.3",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.93.0",
+    "next": "16.5.3",
+    "next-themes": "^0.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "shiki": "^4.6.1",
+    "simple-icons": "^16.41.0",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@content-collections/cli": "^0.1.10",
+    "@content-collections/core": "^0.15.5",
+    "@content-collections/next": "^0.2.12",
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/typography": "^0.5.20",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.5.3",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "tw-animate-css": "^1.5.0",
+    "typescript": "^5.9.3",
+    "zod": "^4.6.7"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp",
+      "unrs-resolver"
+    ],
+    "overrides": {
+      "toml": "^5.0.1",
+      "uuid": "^11.1.1",
+      "postcss-selector-parser": "^6.1.5"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  # These jobs test the template itself. Copies of it skip them, so filling in
+  # your own details never causes a "failed" email.
+  check:
+    if: github.repository == 'create4chris-source/portfolio'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm typecheck
+      - run: pnpm test
+      - run: pnpm build
+
+  e2e:
+    name: e2e (${{ matrix.target }})
+    if: github.repository == 'create4chris-source/portfolio'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        target: [server, static]
+    env:
+      # Demo mode builds the preset pages too, so they get tested.
+      NEXT_PUBLIC_DEMO_MODE: "true"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm exec playwright install --with-deps chromium
+      - if: matrix.target == 'server'
+        run: pnpm build && pnpm test:e2e
+      # Same build as GitHub Pages: plain files under a /portfolio sub-folder.
+      - if: matrix.target == 'static'
+        run: pnpm build:static && pnpm test:e2e
+        env:
+          E2E_STATIC: "1"
+          NEXT_PUBLIC_BASE_PATH: /portfolio

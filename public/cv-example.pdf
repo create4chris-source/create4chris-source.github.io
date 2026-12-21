@@ -1,0 +1,52 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 785 >>
+stream
+BT
+/F2 22 Tf 1 0 0 1 60 780 Tm (Christian Example) Tj
+/F1 12 Tf 1 0 0 1 60 758 Tm (Full-Stack Developer  |  hello@example.com  |  example.com) Tj
+/F2 11 Tf 1 0 0 1 60 730 Tm (PLACEHOLDER CV - replace public/cv-example.pdf with your own file.) Tj
+/F2 14 Tf 1 0 0 1 60 690 Tm (Experience) Tj
+/F1 11 Tf 1 0 0 1 72 670 Tm (- Senior Developer, Acme Corp (2022 - Present)) Tj
+/F1 11 Tf 1 0 0 1 72 654 Tm (- Developer, Globex (2019 - 2022)) Tj
+/F1 11 Tf 1 0 0 1 72 638 Tm (- Junior Developer, Initech (2017 - 2019)) Tj
+/F2 14 Tf 1 0 0 1 60 604 Tm (Education) Tj
+/F1 11 Tf 1 0 0 1 72 584 Tm (- BSc Computer Science, Example State University (2013 - 2017)) Tj
+/F2 14 Tf 1 0 0 1 60 550 Tm (Skills) Tj
+/F1 11 Tf 1 0 0 1 72 530 Tm (- TypeScript, React, Next.js, Node.js, PostgreSQL, Docker) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Title (Example CV - placeholder) /Author (Portfolio Template) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001086 00000 n 
+0000001156 00000 n 
+0000001231 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+1315
+%%EOF
