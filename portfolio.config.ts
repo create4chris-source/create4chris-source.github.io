@@ -11,7 +11,7 @@
 import { definePortfolio } from "@/lib/config/define";
 
 export default definePortfolio({
-  // Fallback content for anything left out: "developer" | "designer" | "videoCreator"
+  // The template: "developer" | "designer" | "videoCreator" | "studio" | "kinetic"
   preset: "developer",
   // Themes: "mono" | "ocean" | "forest" | "sunset" | "orchid". colorMode: "light" | "dark" | "system"
   site: {
@@ -47,7 +47,7 @@ export default definePortfolio({
     availability: "Open to new projects",
   },
   hero: {
-    greeting: "{firstName} makes videos and automates the work behind them.",
+    greeting: "I make videos that sell, and automate the work behind them.",
     intro: "I'm an AI video and automation specialist in Nigeria. I help businesses make short-form video, run ads and automate repetitive marketing work.",
     buttons: [
       { label: "See my work", href: "#projects" },
